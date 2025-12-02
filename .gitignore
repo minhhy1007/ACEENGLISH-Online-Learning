@@ -22,3 +22,17 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Dependencies của Node/React
+/AceEnglish/client/node_modules
+/AceEnglish/client/dist
+/AceEnglish/client/.svelte-kit
+.env
+.DS_Store
+
+# Dependencies của PHP/Composer
+/Backend/vendor
+
+# Logs và Database
+/Backend/logs
+/Backend/api/config/db.php  # Rất quan trọng: Không đẩy mật khẩu DB
+/AceEnglish/client/src/hooks/useSharedData.js # Nếu chứa API keys
